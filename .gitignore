@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Matplotlib
+.mpl/
+
+# Model outputs (大文件，通常不上传)
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Data files (根据实际情况决定是否上传)
+# 如果数据文件很大或包含敏感信息，建议不上传
+# *.npy
+# *.csv
+# *.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+* copy.py
+* copy 2.py
+
